@@ -1,0 +1,210 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+:root{
+--White: hsl(0, 0%, 100%);
+--main-bg-color: hsl(30, 54%, 90%);
+--Stone150: hsl(30, 18%, 87%);
+--Stone600: hsl(30, 10%, 34%);
+--Stone900: hsl(24, 5%, 18%);
+--Brown80 : hsl(14, 45%, 36%);
+--Rose800 : hsl(332, 51%, 32%);
+--Rose50  : hsl(330, 100%, 98%);
+
+--font-family-Outfit:'Outfit',sans-serif;
+--font-family-Young: 'Young Serif' , serif;
+
+--font-normal: 400;
+--font-semi-bold: 600;
+--font-bold: 700;
+}
+main{
+    height: 100%;
+    background-color: var(--main-bg-color); 
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--font-family-Outfit);
+    color: var(--Stone600);
+ 
+}
+.receita{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 23rem;
+    padding: 0 2rem;
+    background-color:var(--White);
+    gap: 1rem;
+}
+
+.receita-h2{
+    font-family: var(--font-family-Young);
+    color: var(--Brown80);
+    font-weight: var(--font-normal); 
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+.receita-imagem img{
+    width: 23rem;
+    display: block;
+}
+.receita-apresentacao{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+}
+.receita-apresentacao h1{
+    font-family: var(--font-family-Young);
+    line-height: 100%;
+    color: var(--Stone900);
+}
+
+.receita-preparo{
+    background-color: var(--Rose50);
+    width: 19rem;
+    border-radius: 0.5rem;
+    padding-left: 0.5rem;
+}
+.receita-preparo h2 {
+    font-size: 1.3rem;
+    margin: 1rem 0 1rem 1rem;
+    color: var(--Rose800);
+    
+}
+.receita-preparo ul{
+    font-size: 1rem;
+    list-style-type: none;
+    margin-left: 1.5rem;
+    padding-bottom: 1.3rem;
+   
+}
+.receita-preparo li{    
+    position: relative;
+    padding-left: 2rem; 
+    padding-right: 2rem;
+    margin-bottom: 0.4rem;
+    line-height: 1.5;
+}
+.receita-preparo li::before{
+    content: "•";
+    color: var(--Rose800);
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+}
+
+.label-bold{
+    font-weight: var(--font-bold);
+}
+
+.receita-lista-ingrediente{
+    display: flex;
+    flex-direction: column;
+    padding-left: 1rem;
+    
+
+}
+.receita-lista-ingrediente ul{
+    list-style-type: none;
+    margin-left: 0.5rem; 
+}
+
+.receita-lista-ingrediente li{
+    position: relative;
+    padding-left: 1.5rem; 
+    margin-bottom: 0.4rem;
+    line-height: 1.5;
+    
+}
+.receita-lista-ingrediente li::before{
+    content: "•";
+    color: var(--Rose800);
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.receita-instrucao{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.receita-instrucao ol{
+    margin-left: 1.5rem;
+
+}
+.receita-instrucao li{
+    margin-bottom: 0.4rem;
+    padding-left: 1rem;
+    line-height: 1.5;
+}
+.receita-instrucao li::marker{
+    color: var(--Brown80);
+    font-weight: 700;
+}
+hr {
+    width:100%;
+    border-color: rgba(211, 199, 199, 0.247);
+   
+}
+
+.receita-nutricao-row{
+    display: grid;
+    grid-template-columns: 1fr  8rem; /* valor fixo → alinhamento perfeito */
+    padding: 1rem;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.valor{
+
+    color: var(--Brown80);
+    font-weight: 600;
+}
+#row-end{
+    border: none;
+}
+
+@media(min-width: 55rem){
+
+    .container{
+        min-height: 100vh;
+        justify-content: center;
+        
+    }
+
+    .receita{
+        border-radius: 1rem;
+        max-width: 48rem;
+        padding: 2rem;
+    }
+    .receita-imagem img{
+        width: 100%;
+        border-radius: 1rem;
+    }
+    .receita-preparo{
+        width: 100%;
+    }
+    .receita-instrucao{
+        width: 100%;
+    }
+    .receita-lista-ingrediente{
+        width: 100%;
+        padding:0
+
+    }
+    .receita-nutricao{
+        width: 100%;
+    }
+}
